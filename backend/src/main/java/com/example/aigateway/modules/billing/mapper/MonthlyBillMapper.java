@@ -1,0 +1,9 @@
+package com.example.aigateway.modules.billing.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.example.aigateway.modules.billing.entity.MonthlyBill;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface MonthlyBillMapper extends BaseMapper<MonthlyBill> {
+}
